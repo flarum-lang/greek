@@ -1,55 +1,97 @@
 # Greek language pack for [Flarum](https://flarum.org/)
 
-[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/greek?color=success&label=stable)](https://packagist.org/packages/flarum-lang/greek) 
-[![Latest Unstable Version](https://img.shields.io/packagist/v/flarum-lang/greek?include_prereleases&label=unstable)](https://packagist.org/packages/flarum-lang/greek) 
-[![License](https://img.shields.io/packagist/l/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek) 
-[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek/stats) 
-[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek/stats) 
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/greek?color=success&label=stable)](https://packagist.org/packages/flarum-lang/greek)
+[![License](https://img.shields.io/packagist/l/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/greek)](https://packagist.org/packages/flarum-lang/greek/stats)
 
-This language pack contains Greek translations for Flarum (compatible with `2.0.0` or newer) and popular extensions. Full list of supported extensions is available below.
+Greek translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`2.0.0`<!-- flarum-version-stop --> or newer.
+
+[Διαβάστε το στα ελληνικά](https://github.com/flarum-lang/greek/blob/2.x/README-el.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 2.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 1.x? [Go to the language pack for Flarum 1.x](https://github.com/flarum-lang/greek/tree/master).
+
+<!-- flarum-lines-stop -->
+
+
+## Translating
+
+**[Translate to Greek on Weblate](https://weblate.rob006.net/languages/el/flarum2/)**
+
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/flarum2) (`flarum2` branch, `translations/el/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
+
+
+## Maintainers
+
+<!-- maintainers-start -->
+
+This language pack is maintained by [@futuresound](https://github.com/futuresound). New versions are published after a maintainer approves them, or automatically after about a week if nobody responds.
+
+<!-- maintainers-stop -->
 
 
 ## Installation
 
-You can install language pack using [Composer](https://getcomposer.org/):
+With [Composer](https://getcomposer.org/), in the directory of your forum:
+
+<!-- install-command-start -->
 
 ```console
 composer require "flarum-lang/greek:*"
 ```
 
-Then enable extension in admin panel of your Flarum.
+<!-- install-command-stop -->
+
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/greek` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
 
 
 ## Updating
 
-You can update language pack using [Composer](https://getcomposer.org/):
-
 ```console
 composer update flarum-lang/greek
-```
-
-Then clear the cache:
-
-```console
 php flarum cache:clear
 ```
 
-## Contributing
-
-All translations are managed on this [Weblate instance](https://weblate.rob006.net/engage/flarum2/el/), no coding skills or Git knowledge is required to contribute. Flarum internal strings are handled in the 'core' component, otherwise select the extension you want to translate. You can use the search function on a components page to quickly find specific strings you wish to translate or update.
-
-**Additions and improvements to the translations are very welcome, all help is greatly appreciated!**
+Extension Manager clears the cache by itself.
 
 
-## Translation status for Flarum core
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/greek:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/greek/issues) or on the [forum](https://discuss.flarum.org/d/26162).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/el/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/core/el/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum2/el/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/validation/el/) |
 
-
-## Translation status for official extensions
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -73,8 +115,7 @@ All translations are managed on this [Weblate instance](https://weblate.rob006.n
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Translation status for Friends of Flarum extensions
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
@@ -95,8 +136,7 @@ All translations are managed on this [Weblate instance](https://weblate.rob006.n
 
 <!-- fof-extensions-list-stop -->
 
-
-## Translation status for community extensions
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
@@ -108,8 +148,7 @@ All translations are managed on this [Weblate instance](https://weblate.rob006.n
 
 <!-- various-extensions-list-stop -->
 
-
-## Translation status for premium extensions
+### Premium extensions
 
 <!-- premium-extensions-list-start -->
 
@@ -121,8 +160,6 @@ All translations are managed on this [Weblate instance](https://weblate.rob006.n
 
 ## Credits
 
-This language pack is part of [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-Translation for Day.js comes from the [source](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/el.js).
-
-Translation for `validation.yml` is based on [Laravel translations](https://github.com/Laravel-Lang/lang/blob/8.1.3/src/el/validation.php).
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/el.js).
